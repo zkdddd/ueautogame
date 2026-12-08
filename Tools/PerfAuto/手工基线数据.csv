@@ -1,0 +1,10 @@
+﻿场景ID,场景名,轮次,run_id,关卡,机型,分辨率,画质,采集帧数,有效帧,平均FPS,FrameTime_mean,p50,p95,p99,max,GameThread_p95,GPU_p95,1%Low_FPS,Jank%,verdict
+TP-01,第三人称模板关卡,1,run_20261208_164705_tpm3,/Game/ThirdPerson/Lvl_ThirdPerson,V_ZKDAZHAN-PCQJ,1920x1080,引擎默认（未锁定）,2401,1921,39.99,25.01,24.62,27.38,29.75,60.10,27.39,18.20,30.29,0.05,valid
+TP-01,第三人称模板关卡,2,run_20261208_164322_tpm1,/Game/ThirdPerson/Lvl_ThirdPerson,V_ZKDAZHAN-PCQJ,1920x1080,引擎默认（未锁定）,2401,1921,39.99,25.01,24.63,27.44,29.95,60.55,27.52,18.25,29.61,0.05,valid
+TP-01,第三人称模板关卡,3,run_20261208_164511_tpm2,/Game/ThirdPerson/Lvl_ThirdPerson,V_ZKDAZHAN-PCQJ,1920x1080,引擎默认（未锁定）,2401,1921,39.66,25.21,24.74,28.00,31.02,63.52,28.23,18.08,28.94,0.05,valid
+CB-01,战斗变体关卡,1,run_20261208_165124_cbm3,/Game/Variant_Combat/Lvl_Combat,V_ZKDAZHAN-PCQJ,1920x1080,引擎默认（未锁定）,2401,1921,93.68,10.68,10.52,12.34,13.41,16.91,4.81,7.99,70.46,0.00,valid
+CB-01,战斗变体关卡,2,run_20261208_165011_cbm2,/Game/Variant_Combat/Lvl_Combat,V_ZKDAZHAN-PCQJ,1920x1080,引擎默认（未锁定）,2401,1921,92.33,10.83,10.68,12.58,13.74,16.02,4.95,8.06,68.36,0.00,valid
+CB-01,战斗变体关卡,3,run_20261208_164853_cbm1,/Game/Variant_Combat/Lvl_Combat,V_ZKDAZHAN-PCQJ,1920x1080,引擎默认（未锁定）,2401,1921,89.98,11.11,10.98,12.94,14.06,16.99,5.09,8.10,68.32,0.00,valid
+PF-01,平台跳跃变体关卡,1,run_20261208_165350_pfm2,/Game/Variant_Platforming/Lvl_Platforming,V_ZKDAZHAN-PCQJ,1920x1080,引擎默认（未锁定）,2401,1921,95.37,10.49,10.35,11.93,12.84,15.24,4.29,8.58,73.99,0.00,valid
+PF-01,平台跳跃变体关卡,2,run_20261208_165501_pfm3,/Game/Variant_Platforming/Lvl_Platforming,V_ZKDAZHAN-PCQJ,1920x1080,引擎默认（未锁定）,2401,1921,94.51,10.58,10.47,11.98,12.76,17.10,4.64,8.62,72.43,0.00,valid
+PF-01,平台跳跃变体关卡,3,run_20261208_165238_pfm1,/Game/Variant_Platforming/Lvl_Platforming,V_ZKDAZHAN-PCQJ,1920x1080,引擎默认（未锁定）,2401,1921,93.26,10.72,10.55,12.68,14.25,20.62,4.59,8.64,65.00,0.00,valid

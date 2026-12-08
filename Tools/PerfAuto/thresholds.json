@@ -1,0 +1,119 @@
+{
+  "_note": "由 baseline_summary.py 从基线跑测自动生成。阈值 = 基线均值 ± 2×该指标实测波动（δ 上限 10.0%），级别为 Warn（基线锚）。拿到产品目标后，应另加一条 Block 级绝对阈值。",
+  "default": {
+    "rules": []
+  },
+  "scenes": {
+    "TP-01": {
+      "name": "第三人称模板关卡",
+      "baseline": {
+        "runs": 3,
+        "p95_mean": 27.61,
+        "p95_range": [
+          27.38,
+          28.0
+        ],
+        "p95_dispersion_pct": 2.24,
+        "p95_cv_pct": 1.01,
+        "p95_delta_pct": 4.49,
+        "p95_delta_capped": false,
+        "low1_mean": 29.62,
+        "low1_dispersion_pct": 4.57,
+        "low1_cv_pct": 1.87,
+        "low1_delta_pct": 9.14,
+        "low1_delta_capped": false,
+        "unstable": false
+      },
+      "rules": [
+        {
+          "metric": "FrameTime.p95",
+          "op": "<=",
+          "value": 28.85,
+          "level": "Warn",
+          "desc": "P95 帧时间（基线 27.61ms，含 4.49% 噪声余量）"
+        },
+        {
+          "metric": "low_1pct_fps",
+          "op": ">=",
+          "value": 26.91,
+          "level": "Warn",
+          "desc": "1% Low FPS（基线 29.62，含 9.14% 噪声余量）"
+        }
+      ]
+    },
+    "CB-01": {
+      "name": "战斗变体关卡",
+      "baseline": {
+        "runs": 3,
+        "p95_mean": 12.62,
+        "p95_range": [
+          12.34,
+          12.94
+        ],
+        "p95_dispersion_pct": 4.77,
+        "p95_cv_pct": 1.96,
+        "p95_delta_pct": 9.54,
+        "p95_delta_capped": false,
+        "low1_mean": 69.05,
+        "low1_dispersion_pct": 3.1,
+        "low1_cv_pct": 1.45,
+        "low1_delta_pct": 6.2,
+        "low1_delta_capped": false,
+        "unstable": false
+      },
+      "rules": [
+        {
+          "metric": "FrameTime.p95",
+          "op": "<=",
+          "value": 13.82,
+          "level": "Warn",
+          "desc": "P95 帧时间（基线 12.62ms，含 9.54% 噪声余量）"
+        },
+        {
+          "metric": "low_1pct_fps",
+          "op": ">=",
+          "value": 64.77,
+          "level": "Warn",
+          "desc": "1% Low FPS（基线 69.05，含 6.20% 噪声余量）"
+        }
+      ]
+    },
+    "PF-01": {
+      "name": "平台跳跃变体关卡",
+      "baseline": {
+        "runs": 3,
+        "p95_mean": 12.19,
+        "p95_range": [
+          11.93,
+          12.68
+        ],
+        "p95_dispersion_pct": 6.16,
+        "p95_cv_pct": 2.82,
+        "p95_delta_pct": 10.0,
+        "p95_delta_capped": true,
+        "low1_mean": 70.47,
+        "low1_dispersion_pct": 12.76,
+        "low1_cv_pct": 5.57,
+        "low1_delta_pct": 10.0,
+        "low1_delta_capped": true,
+        "unstable": false
+      },
+      "rules": [
+        {
+          "metric": "FrameTime.p95",
+          "op": "<=",
+          "value": 13.41,
+          "level": "Warn",
+          "desc": "P95 帧时间（基线 12.19ms，含 10.00% 噪声余量）"
+        },
+        {
+          "metric": "low_1pct_fps",
+          "op": ">=",
+          "value": 63.43,
+          "level": "Warn",
+          "desc": "1% Low FPS（基线 70.47，含 10.00% 噪声余量）"
+        }
+      ]
+    }
+  }
+}

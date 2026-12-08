@@ -1,0 +1,26 @@
+# UE 生成物（可重建，不入库）
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+
+# UBT / VS 生成的工程文件
+*.sln
+*.slnx
+*.opensdf
+*.sdf
+*.suo
+*.VC.db
+*.VC.opendb
+
+# 性能跑测产物（体积大，按需重采）
+Tools/PerfAuto/data/
+Tools/PerfAuto/__pycache__/
+__pycache__/
+*.pyc
+
+# 系统垃圾
+Thumbs.db
+.DS_Store
+desktop.ini
